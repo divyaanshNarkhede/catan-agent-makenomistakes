@@ -1,0 +1,8 @@
+[
+  {"name": "F", "path": "examples/f_agent.py"},
+  {"name": "v2", "path": "mnm/agent/agent.py"},
+  {"name": "hbot", "path": "mnm/bots/hbot/agent.py", "params": {"vpcard_w": 120, "win_w": 1e16, "lr_w": 1e5}},
+  {"name": "sbot3", "path": "mnm/bots/sbot/agent.py", "params": {"depth": 3}},
+  {"name": "obot", "path": "mnm/bots/obot/agent.py", "params": {"open_mode": "lookahead", "open_score": "lin"}},
+  {"name": "rulebot", "path": "submissions/v0-rulebot/agent.py"}
+]

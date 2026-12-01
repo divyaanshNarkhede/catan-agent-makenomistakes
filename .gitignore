@@ -1,0 +1,25 @@
+# Python and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Experiment outputs: logs, game records and training data (regenerable with mnm/tools and mnm/jobs)
+mnm/runs/
+*.log
+*.jsonl
+*.npz
+*.npy
+
+
+# Large files
+*.zip

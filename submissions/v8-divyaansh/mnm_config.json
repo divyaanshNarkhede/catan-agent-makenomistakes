@@ -1,0 +1,1 @@
+{"opening": {"open_mode": "lookahead", "open_score": "lin", "open_road": "f", "open_weights": "mnm_open_weights_v8o-divyaansh.json"}, "win_search": true, "win_need": 2, "win_depth": 3, "win_max_s": 0.008}
